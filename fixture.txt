@@ -1,1 +1,1 @@
-Synthetic Git history test entry 2
+Synthetic Git history test entry 3
